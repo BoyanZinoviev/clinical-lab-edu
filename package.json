@@ -10,7 +10,8 @@
     "preview": "vite preview",
     "typecheck": "tsc --noEmit",
     "build:offline": "node scripts/build-offline.mjs",
-    "verify:content": "node scripts/verify-content.mjs"
+    "verify:content": "node scripts/verify-content.mjs",
+    "verify:exam": "node scripts/verify-exam.mjs"
   },
   "dependencies": {
     "react": "^19.2.0",

@@ -62,6 +62,9 @@ export default function Home() {
               <a href="#/kachestven-kontrol" className="btn">
                 <Icon name="shieldCheck" size={18} /> Качествен контрол
               </a>
+              <a href="#/izpit" className="btn">
+                <Icon name="graduation" size={18} /> Изпит
+              </a>
             </div>
           </div>
           <div className="hidden lg:block">

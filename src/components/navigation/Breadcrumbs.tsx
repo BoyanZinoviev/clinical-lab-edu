@@ -13,6 +13,7 @@ export function crumbsFor(route: Route): Crumb[] {
   const p = route.path;
   if (p === '/') return [{ label: 'Начало' }];
   if (p === '/metodi') return [home, { label: 'Аналитични методи' }];
+  if (p === '/izpit') return [home, { label: 'Изпит' }];
   if (p === '/za-proekta') return [home, { label: 'За проекта' }];
   const topic = topicByPath(p);
   if (topic) {

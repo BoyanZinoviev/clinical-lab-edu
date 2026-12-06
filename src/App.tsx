@@ -21,6 +21,7 @@ import BloodGas from './pages/BloodGas';
 import HPLC from './pages/HPLC';
 import Calibration from './pages/Calibration';
 import QualityControl from './pages/QualityControl';
+import Exam from './pages/Exam';
 
 function Page({ path }: { path: string }) {
   switch (path) {
@@ -62,6 +63,8 @@ function Page({ path }: { path: string }) {
       return <Calibration />;
     case '/kachestven-kontrol':
       return <QualityControl />;
+    case '/izpit':
+      return <Exam />;
     case '/za-proekta':
       return <About />;
     default:

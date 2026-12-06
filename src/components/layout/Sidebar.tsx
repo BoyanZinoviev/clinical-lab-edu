@@ -123,6 +123,9 @@ export function Sidebar({ route, open, onClose }: Props) {
               />
             </li>
             <li>
+              <NavItem to="/izpit" icon="graduation" label="Изпит" active={route.path === '/izpit'} onNavigate={onClose} />
+            </li>
+            <li>
               <NavItem to="/za-proekta" icon="info" label="За проекта" active={route.path === '/za-proekta'} onNavigate={onClose} />
             </li>
           </ul>
