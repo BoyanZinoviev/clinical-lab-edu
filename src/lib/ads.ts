@@ -6,9 +6,12 @@ declare global {
   }
 }
 
-/** Рекламите се зареждат само от http(s) и само ако е зададен издател. Офлайн файлът (file://) никога не зарежда външни ресурси. */
+/**
+ * Рекламите са включени само ако е зададен издател И поне един рекламен блок, и то само от http(s).
+ * Докато няма рекламен блок или в офлайн файла (file://), не се зарежда външен ресурс.
+ */
 export function adsEnabled(): boolean {
-  return ADS.publisherId !== '' && /^https?:$/.test(window.location.protocol);
+  return ADS.publisherId !== '' && Object.values(ADS.slots).some((v) => v !== '') && /^https?:$/.test(window.location.protocol);
 }
 
 /**
