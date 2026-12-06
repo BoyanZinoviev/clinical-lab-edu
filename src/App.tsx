@@ -9,6 +9,12 @@ import Magnesium from './pages/Magnesium';
 import Phosphorus from './pages/Phosphorus';
 import Glucose from './pages/Glucose';
 import Creatinine from './pages/Creatinine';
+import Iron from './pages/Iron';
+import Calcium from './pages/Calcium';
+import Bilirubin from './pages/Bilirubin';
+import TotalProtein from './pages/TotalProtein';
+import UricAcid from './pages/UricAcid';
+import Urea from './pages/Urea';
 import ProteinFractionation from './pages/ProteinFractionation';
 import ISE from './pages/ISE';
 import BloodGas from './pages/BloodGas';
@@ -32,6 +38,18 @@ function Page({ path }: { path: string }) {
       return <Glucose />;
     case '/metodi/kreatinin':
       return <Creatinine />;
+    case '/metodi/zhelyazo':
+      return <Iron />;
+    case '/metodi/kaltsii':
+      return <Calcium />;
+    case '/metodi/bilirubin':
+      return <Bilirubin />;
+    case '/metodi/obsht-beltak':
+      return <TotalProtein />;
+    case '/metodi/pikochna-kiselina':
+      return <UricAcid />;
+    case '/metodi/ureya':
+      return <Urea />;
     case '/metodi/fraktsionirane-belteci':
       return <ProteinFractionation />;
     case '/metodi/ise':

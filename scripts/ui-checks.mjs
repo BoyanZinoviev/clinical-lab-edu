@@ -87,13 +87,13 @@ const desk = await browser.newContext({ viewport: { width: 1440, height: 900 } }
 {
   /* Всеки модул: 10 раздела по ред, Q&A, източници; няма протекли маркери */
   const expected = ['Въведение', 'Принцип на метода', 'Необходими компоненти', 'Графична визуализация', 'Процес на измерване', 'Интерпретация на резултатите', 'Предимства и ограничения', 'Важно за изпита', 'Терминология', 'Източници'];
-  for (const r of ['/metodi/turbidimetriya', '/metodi/magnezii', '/metodi/fosfor', '/metodi/glyukoza', '/metodi/kreatinin', '/metodi/fraktsionirane-belteci', '/metodi/ise', '/metodi/kravno-gazov-analiz', '/metodi/hplc', '/kalibraciya', '/kachestven-kontrol']) {
+  for (const r of ['/metodi/turbidimetriya', '/metodi/magnezii', '/metodi/fosfor', '/metodi/glyukoza', '/metodi/kreatinin', '/metodi/zhelyazo', '/metodi/kaltsii', '/metodi/bilirubin', '/metodi/obsht-beltak', '/metodi/pikochna-kiselina', '/metodi/ureya', '/metodi/fraktsionirane-belteci', '/metodi/ise', '/metodi/kravno-gazov-analiz', '/metodi/hplc', '/kalibraciya', '/kachestven-kontrol']) {
     const p = await newPage(desk, r);
     const h2 = (await p.locator('main h2').allInnerTexts()).map((t) => t.replace(/^\s*\d+[.\s]*/, '').trim());
     const same = expected.every((e, i) => (h2[i] ?? '').toLowerCase().includes(e.toLowerCase()));
     check(same, `${r}: разделите са в зададения ред${same ? '' : ' → ' + h2.join(' | ')}`);
     const text = await p.locator('main').innerText();
-    const leaks = text.match(/\*\*|\{\{|\}\}|undefined|NaN|\[object|\bnull\b/g);
+    const leaks = text.match(/\*\*|\{\{|\}\}|undefined|\bNaN\b|\[object|\bnull\b/g);
     check(!leaks, `${r}: няма протекли маркери${leaks ? ' → ' + [...new Set(leaks)].join(',') : ''}`);
     const refs = await p.locator('main li').filter({ hasText: /\d{4}/ }).count();
     check(refs >= 3, `${r}: източници в края (${refs})`);

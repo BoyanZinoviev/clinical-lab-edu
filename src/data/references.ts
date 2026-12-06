@@ -430,6 +430,44 @@ export const references: Reference[] = [
     note: 'Cibacron Blue F3G-A свързва албумин електростатично и/или хидрофобно; свързва и някои ензими и други белтъци.',
   },
 
+  /* ───────── Желязо, калций, билирубин, общ белтък, пикочна киселина, урея ───────── */
+  {
+    id: 'stookey1970',
+    kind: 'article',
+    citation: 'Stookey LL. Ferrozine – a new spectrophotometric reagent for iron. Anal Chem. 1970;42(7):779–781.',
+    note: 'Описание на хромогена ферозин и на цветния му комплекс с Fe²⁺.',
+  },
+  {
+    id: 'michaylova1971',
+    kind: 'article',
+    citation: 'Michaylova V, Ilkova P. Photometric determination of micro amounts of calcium with arsenazo III. Anal Chim Acta. 1971;53(1):194–198.',
+    note: 'Фотометрично определяне на калций с багрилото арсеназо III.',
+  },
+  {
+    id: 'jendrassik1938',
+    kind: 'article',
+    citation: 'Jendrassik L, Gróf P. Vereinfachte photometrische Methoden zur Bestimmung des Blutbilirubins. Biochem Z. 1938;297:81–89.',
+    note: 'Оригиналният метод за билирубин с диазореагент и ускорител (кофеин).',
+  },
+  {
+    id: 'gornall1949',
+    kind: 'article',
+    citation: 'Gornall AG, Bardawill CJ, David MM. Determination of serum proteins by means of the biuret reaction. J Biol Chem. 1949;177(2):751–766.',
+    note: 'Класическото описание на биуретовата реакция за общ белтък в серум.',
+  },
+  {
+    id: 'fossati1980',
+    kind: 'article',
+    citation: 'Fossati P, Prencipe L, Berti G. Use of 3,5-dichloro-2-hydroxybenzenesulfonic acid/4-aminophenazone chromogenic system in direct enzymic assay of uric acid in serum and urine. Clin Chem. 1980;26(2):227–231.',
+    note: 'Ензимно определяне на пикочна киселина с уриказа, пероксидаза и хромогенната система DCFS/4-аминофеназон.',
+  },
+  {
+    id: 'talke1965',
+    kind: 'article',
+    citation: 'Talke H, Schubert GE. Enzymatische Harnstoffbestimmung in Blut und Serum im optischen Test nach Warburg. Klin Wochenschr. 1965;43:174–175.',
+    note: 'Оригиналният кинетичен UV тест за урея с уреаза и глутамат дехидрогеназа.',
+  },
+
   /* ───────── Производители ───────── */
   {
     id: 'inserts',

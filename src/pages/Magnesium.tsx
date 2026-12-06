@@ -1,5 +1,6 @@
 import { ModulePage } from '../components/education/ModulePage';
 import { MagnesiumDiagram } from '../components/visualizations/MagnesiumDiagram';
+import { ProtocolCard } from '../components/visualizations/ProtocolCard';
 import { magnesiumContent } from '../data/content/magnesium';
 import { topicById } from '../data/topics';
 
@@ -10,7 +11,8 @@ export default function Magnesium() {
       content={magnesiumContent}
       visualization={
         <>
-        <MagnesiumDiagram />
+          <MagnesiumDiagram />
+          <ProtocolCard id="magnezii" />
         </>
       }
     />
