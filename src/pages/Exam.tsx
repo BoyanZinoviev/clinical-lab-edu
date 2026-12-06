@@ -2,6 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Icon } from '../components/ui/Icon';
 import { Link } from '../components/ui/Link';
 import { Segmented, Toggle } from '../components/ui/Controls';
+import { AdSlot } from '../components/ui/AdSlot';
 import { examQuestions, type ExamQuestion } from '../data/exam';
 import { topics } from '../data/topics';
 
@@ -271,6 +272,8 @@ export default function Exam() {
               <li>Резултатът не се записва никъде – няма регистрация и данни за потребителя.</li>
             </ul>
           </section>
+
+          <AdSlot name="exam" />
         </>
       )}
 
@@ -361,6 +364,8 @@ export default function Exam() {
               })}
             </ul>
           </section>
+
+          <AdSlot name="exam" />
 
           <section className="space-y-4" aria-labelledby="rev-h">
             <div className="flex flex-wrap items-center justify-between gap-3">

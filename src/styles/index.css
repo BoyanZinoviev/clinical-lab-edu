@@ -401,3 +401,36 @@ input[type="range"].range::-moz-range-thumb {
 @media print {
   aside, header, .no-print { display: none !important; }
 }
+
+/* ───────────── Рекламни места ───────────── */
+.ad-slot {
+  margin: 0.5rem 0 1rem;
+  padding: 0.5rem 0.75rem 0.75rem;
+  border: 1px solid color-mix(in srgb, var(--line) 70%, transparent);
+  border-radius: 0.9rem;
+  background: color-mix(in srgb, var(--surface-2) 45%, transparent);
+  text-align: center;
+  overflow: hidden;
+}
+.ad-slot .ad-label {
+  margin: 0 0 0.35rem;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.ad-slot:has(ins[data-ad-status="unfilled"]) { display: none; }
+.ad-preview-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.2rem;
+  min-height: 15.5rem;
+  border: 1.5px dashed var(--line);
+  border-radius: 0.6rem;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+@media (min-width: 640px) { .ad-preview-box { min-height: 7rem; } }

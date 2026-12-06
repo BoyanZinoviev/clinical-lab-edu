@@ -22,6 +22,7 @@ import HPLC from './pages/HPLC';
 import Calibration from './pages/Calibration';
 import QualityControl from './pages/QualityControl';
 import Exam from './pages/Exam';
+import Privacy from './pages/Privacy';
 
 function Page({ path }: { path: string }) {
   switch (path) {
@@ -67,6 +68,8 @@ function Page({ path }: { path: string }) {
       return <Exam />;
     case '/za-proekta':
       return <About />;
+    case '/poveritelnost':
+      return <Privacy />;
     default:
       return <NotFound />;
   }

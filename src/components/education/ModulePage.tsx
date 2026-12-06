@@ -5,6 +5,7 @@ import { Link } from '../ui/Link';
 import { BlockRenderer } from './BlockRenderer';
 import { ComponentsGrid, ExamBox, Glossary, ProcessList, ProsCons, References } from './Parts';
 import { RichText } from '../ui/RichText';
+import { AdSlot } from '../ui/AdSlot';
 import { sections, topics } from '../../data/topics';
 import { scrollToSection, sectionElementId } from '../../lib/router';
 import type { ModuleContent, Topic } from '../../types';
@@ -159,6 +160,8 @@ export function ModulePage({
             {content.processNotes && <BlockRenderer blocks={content.processNotes} />}
           </SectionShell>
 
+          <AdSlot name="lessonMiddle" />
+
           <SectionShell id="interpretaciya" index={6} title="Интерпретация на резултатите">
             <BlockRenderer blocks={content.interpretation} />
           </SectionShell>
@@ -179,6 +182,8 @@ export function ModulePage({
           <SectionShell id="iztochnici" index={10} title="Източници">
             <References ids={content.references} />
           </SectionShell>
+
+          <AdSlot name="lessonEnd" />
 
           <nav aria-label="Предишен и следващ урок" className="no-print mt-4 grid gap-3 border-t border-line pt-6 sm:grid-cols-2">
             {prev ? (

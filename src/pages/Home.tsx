@@ -1,3 +1,4 @@
+import { AdSlot } from '../components/ui/AdSlot';
 import { Icon } from '../components/ui/Icon';
 import { TopicCard } from '../components/education/TopicCard';
 import { learnPillars, topics } from '../data/topics';
@@ -88,6 +89,8 @@ export default function Home() {
           ))}
         </div>
       </section>
+
+      <AdSlot name="home" />
 
       <section aria-labelledby="learn-h" className="card p-6 sm:p-8">
         <p className="eyebrow !m-0">Подход</p>

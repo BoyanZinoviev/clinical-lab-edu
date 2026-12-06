@@ -5,6 +5,8 @@ import { TopBar } from './TopBar';
 import { SearchDialog } from '../navigation/SearchDialog';
 import { useTheme } from '../../hooks/useTheme';
 import { scrollToSection } from '../../lib/router';
+import { adsEnabled } from '../../lib/ads';
+import { Link } from '../ui/Link';
 import type { Route } from '../../lib/router';
 
 export function AppShell({ route, children }: { route: Route; children: ReactNode }) {
@@ -66,9 +68,17 @@ export function AppShell({ route, children }: { route: Route; children: ReactNod
         <footer className="mx-auto max-w-[1240px] px-3 pb-10 pt-4 text-xs leading-relaxed text-muted sm:px-6 lg:px-10">
           <p className="!m-0 border-t border-line pt-4">
             Клинична лаборатория – Интерактивно обучение. Образователен проект: всички числови примери са илюстративни и не представляват
-            реални резултати на пациенти. Приложението работи изцяло в браузъра, без сървър и без интернет връзка.
+            реални резултати на пациенти.{' '}
+            {adsEnabled()
+              ? 'Уроците и визуализациите работят изцяло в браузъра; рекламите се зареждат от Google.'
+              : 'Приложението работи изцяло в браузъра, без сървър и без интернет връзка.'}
           </p>
-          <p className="!mb-0 !mt-2 font-medium text-ink">© 2026 Boyan Zinoviev. Всички права запазени.</p>
+          <p className="!mb-0 !mt-2 flex flex-wrap items-center gap-x-4 gap-y-1">
+            <span className="font-medium text-ink">© 2026 Boyan Zinoviev. Всички права запазени.</span>
+            <Link to="/poveritelnost" className="font-medium text-ink underline decoration-line underline-offset-2 hover:text-accent">
+              Поверителност и реклами
+            </Link>
+          </p>
         </footer>
       </div>
       <SearchDialog open={searchOpen} onClose={() => setSearchOpen(false)} />
