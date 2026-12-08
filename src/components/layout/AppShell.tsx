@@ -75,9 +75,15 @@ export function AppShell({ route, children }: { route: Route; children: ReactNod
           </p>
           <p className="!mb-0 !mt-2 flex flex-wrap items-center gap-x-4 gap-y-1">
             <span className="font-medium text-ink">© 2026 Boyan Zinoviev. Всички права запазени.</span>
-            <Link to="/poveritelnost" className="font-medium text-ink underline decoration-line underline-offset-2 hover:text-accent">
-              Поверителност и реклами
-            </Link>
+            {/^https?:$/.test(window.location.protocol) ? (
+              <a href="/poveritelnost/" className="font-medium text-ink underline decoration-line underline-offset-2 hover:text-accent">
+                Поверителност и реклами
+              </a>
+            ) : (
+              <Link to="/poveritelnost" className="font-medium text-ink underline decoration-line underline-offset-2 hover:text-accent">
+                Поверителност и реклами
+              </Link>
+            )}
           </p>
         </footer>
       </div>
